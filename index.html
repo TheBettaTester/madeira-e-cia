@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Madeira & Cia - Promoção</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+
+    <header>
+
+        <h1>🌳 Madeira & Cia 🌳</h1>
+
+        <p>🎉 Promoção de Aniversário 🎉</p>
+
+        <span class="slogan">
+            Damos um pau na concorrência!
+        </span>
+
+    </header>
+
+
+    <!-- =========================
+         CONTEÚDO PRINCIPAL
+    ========================== -->
+
+    <main class="container">
+
+        <section class="card">
+
+            <div class="logo">
+                🏷️
+            </div>
+
+            <h2>
+                Calcule seu desconto
+            </h2>
+
+            <p class="descricao">
+                Aproveite nossa promoção de aniversário
+                e garanta o melhor preço para o seu bolso!
+            </p>
+
+
+            <!-- =========================
+                 FORMULÁRIO
+            ========================== -->
+
+            <form
+                action="processaCompra.php"
+                method="POST"
+            >
+
+                <!-- NOME -->
+
+                <div class="campo">
+
+                    <label for="txtNome">
+                        Nome do cliente
+                    </label>
+
+                    <input
+                        type="text"
+                        id="txtNome"
+                        name="txtNome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- VALOR DA COMPRA -->
+
+                <div class="campo">
+
+                    <label for="txtValorCompra">
+                        Valor da compra
+                    </label>
+
+                    <div class="input-valor">
+
+                        <span>R$</span>
+
+                        <input
+                            type="text"
+                            id="txtValorCompra"
+                            name="txtValorCompra"
+                            placeholder="0,00"
+                            inputmode="numeric"
+                            autocomplete="off"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORMA DE PAGAMENTO -->
+
+                <div class="campo">
+
+                    <label for="cmbPag">
+                        Forma de pagamento
+                    </label>
+
+                    <select
+                        id="cmbPag"
+                        name="cmbPag"
+                        required
+                    >
+
+                        <option value="">
+                            Selecione uma opção
+                        </option>
+
+                        <option value="pix">
+                            💠 PIX
+                        </option>
+
+                        <option value="cartaoCredito">
+                            💳 Cartão de crédito
+                        </option>
+
+                        <option value="cartaoDebito">
+                            💳 Cartão de débito
+                        </option>
+
+                        <option value="boleto">
+                            🧾 Boleto bancário
+                        </option>
+
+                        <option value="dinheiro">
+                            💵 Dinheiro
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- BOTÃO -->
+
+                <button
+                    type="submit"
+                    class="botao"
+                >
+                    Calcular desconto
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER PICA-PAU
+    ========================== -->
+
+    <footer class="footer-picapau">
+
+        <p>
+            🪵 Obrigado por comprar na Madeira & Cia! 🪵
+        </p>
+
+        <a
+            href="https://www.youtube.com/watch?v=oqUtGvg40CM"
+            target="_blank"
+            title="Clique aqui 👀"
+        >
+
+            <img
+                src="picapau.jpg"
+                alt="Pica-Pau"
+            >
+
+        </a>
+
+    </footer>
+
+
+    <!-- =========================
+         FORMATAÇÃO DO VALOR
+    ========================== -->
+
+    <script>
+
+        const campoValor =
+            document.getElementById("txtValorCompra");
+
+
+        // Limite máximo em centavos
+        // 99999999 = R$ 999.999,99
+
+        const valorMaximo = 99999999;
+
+
+        campoValor.addEventListener("input", function () {
+
+            // Remove tudo que não for número
+
+            let valor =
+                this.value.replace(/\D/g, "");
+
+
+            // Se estiver vazio, limpa o campo
+
+            if (valor === "") {
+
+                this.value = "";
+
+                return;
+
+            }
+
+
+            // =========================
+            // LIMITE MÁXIMO
+            // =========================
+
+            if (parseInt(valor, 10) > valorMaximo) {
+
+                valor =
+                    valorMaximo.toString();
+
+            }
+
+
+            // =========================
+            // CONVERTE PARA DECIMAL
+            // =========================
+
+            // Os dois últimos números
+            // representam os centavos.
+
+            valor =
+                (parseInt(valor, 10) / 100)
+                .toFixed(2);
+
+
+            // Troca ponto decimal por vírgula
+
+            valor =
+                valor.replace(".", ",");
+
+
+            // Adiciona ponto nos milhares
+
+            valor =
+                valor.replace(
+                    /\B(?=(\d{3})+(?!\d))/g,
+                    "."
+                );
+
+
+            // Coloca o valor formatado no campo
+
+            this.value = valor;
+
+        });
+
+    </script>
+
+</body>
+
+</html>

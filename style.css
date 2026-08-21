@@ -1,0 +1,765 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    /*
+       FUNDO DE MADEIRA
+    */
+
+    background-image:
+
+        linear-gradient(
+            rgba(242, 238, 231, 0.65),
+            rgba(242, 238, 231, 0.65)
+        ),
+
+        url("madeira.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    background-repeat: no-repeat;
+
+    color: #3e3328;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+
+    background: #6b4f32;
+
+    color: white;
+
+    padding: 25px 40px;
+
+    text-align: center;
+
+    box-shadow:
+        0 4px 12px rgba(70, 50, 30, 0.2);
+
+}
+
+header h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 6px;
+
+}
+
+header p {
+
+    font-size: 17px;
+
+    opacity: 0.9;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* =========================
+   SLOGAN
+========================= */
+
+.slogan {
+
+    display: inline-block;
+
+    margin-top: 5px;
+
+    padding: 8px 18px;
+
+    background: #a47743;
+
+    color: white;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 35px 20px;
+
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+
+    background: rgba(255, 255, 255, 0.97);
+
+    width: 100%;
+
+    max-width: 480px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(70, 50, 30, 0.20);
+
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+
+    width: 75px;
+
+    height: 75px;
+
+    background: #e7d6b5;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 38px;
+
+    margin: 0 auto 20px;
+
+}
+
+
+/* =========================
+   TÍTULOS
+========================= */
+
+.card h2 {
+
+    text-align: center;
+
+    color: #6b4f32;
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+.resultado h1 {
+
+    text-align: center;
+
+    color: #6b4f32;
+
+    margin-bottom: 20px;
+
+}
+
+.descricao {
+
+    text-align: center;
+
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* =========================
+   CAMPOS
+========================= */
+
+.campo {
+
+    margin-bottom: 20px;
+
+}
+
+.campo label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #574333;
+
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.campo input,
+.campo select {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #d5c7b5;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    background: #fffdf9;
+
+    color: #3e3328;
+
+}
+
+.campo input:focus,
+.campo select:focus {
+
+    outline: none;
+
+    border-color: #a47743;
+
+    box-shadow:
+        0 0 0 3px rgba(164, 119, 67, 0.15);
+
+}
+
+
+/* =========================
+   CAMPO DO VALOR
+========================= */
+
+.input-valor {
+
+    display: flex;
+
+    align-items: center;
+
+    border: 1px solid #d5c7b5;
+
+    border-radius: 10px;
+
+    background: #fffdf9;
+
+    overflow: hidden;
+
+}
+
+.input-valor:focus-within {
+
+    border-color: #a47743;
+
+    box-shadow:
+        0 0 0 3px rgba(164, 119, 67, 0.15);
+
+}
+
+.input-valor span {
+
+    padding-left: 14px;
+
+    font-weight: bold;
+
+    color: #6b4f32;
+
+}
+
+.input-valor input {
+
+    border: none;
+
+    border-radius: 0;
+
+    padding-left: 8px;
+
+}
+
+.input-valor input:focus {
+
+    outline: none;
+
+    box-shadow: none;
+
+}
+
+
+/* =========================
+   BOTÃO
+========================= */
+
+.botao {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #6b4f32;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s,
+        transform 0.2s;
+
+}
+
+.botao:hover {
+
+    background: #4f3925;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================
+   RESULTADO
+========================= */
+
+.saudacao {
+
+    text-align: center;
+
+    color: #666;
+
+    margin-bottom: 25px;
+
+}
+
+.informacoes {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+.info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px;
+
+    background: #f8f5ef;
+
+    border-radius: 10px;
+
+}
+
+.info span {
+
+    color: #666;
+
+}
+
+.info strong {
+
+    color: #574333;
+
+}
+
+.info.desconto {
+
+    background: #f0eadf;
+
+}
+
+
+/* =========================
+   VALOR FINAL
+========================= */
+
+.valor-final {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 8px;
+
+    padding: 20px;
+
+    background: #6b4f32;
+
+    color: white;
+
+    border-radius: 12px;
+
+}
+
+.valor-final span {
+
+    font-weight: bold;
+
+}
+
+.valor-final strong {
+
+    font-size: 22px;
+
+}
+
+
+/* =========================
+   BOTÃO VOLTAR
+========================= */
+
+.botao-voltar {
+
+    display: block;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    margin-top: 25px;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    background: #a47743;
+
+    color: white;
+
+    font-weight: bold;
+
+    transition:
+        background 0.2s,
+        transform 0.2s;
+
+}
+
+.botao-voltar:hover {
+
+    background: #805c33;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================
+   FOOTER PICA-PAU
+========================= */
+
+.footer-picapau {
+
+    width: 100%;
+
+    text-align: center;
+
+    padding: 18px 20px;
+
+    background: #3e3328;
+
+    color: white;
+
+}
+
+.footer-picapau p {
+
+    margin-bottom: 10px;
+
+    font-size: 13px;
+
+    opacity: 0.85;
+
+}
+
+
+/*
+   SOMENTE A IMAGEM FICA CLICÁVEL
+*/
+
+.footer-picapau a {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+.footer-picapau img {
+
+    width: 90px;
+
+    height: auto;
+
+    display: block;
+
+    margin: 0 auto;
+
+    cursor: pointer;
+
+    border-radius: 8px;
+
+    transition:
+        transform 0.25s,
+        opacity 0.25s;
+
+}
+
+.footer-picapau img:hover {
+
+    transform: scale(1.1);
+
+    opacity: 0.9;
+
+}
+
+
+/* =========================
+   REDES SOCIAIS
+========================= */
+
+.redes-sociais {
+
+    position: fixed;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    z-index: 1000;
+
+}
+
+
+/* =========================
+   BOTÕES DAS REDES
+========================= */
+
+.redes-sociais a {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(62, 51, 40, 0.90);
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s,
+        background 0.2s,
+        box-shadow 0.2s;
+
+}
+
+
+/* =========================
+   SVG DAS REDES SOCIAIS
+========================= */
+
+.redes-sociais svg {
+
+    width: 20px;
+
+    height: 20px;
+
+    display: block;
+
+    fill: currentColor;
+
+}
+
+
+/* =========================
+   EFEITO HOVER
+========================= */
+
+.redes-sociais a:hover {
+
+    transform: scale(1.15);
+
+    background: #a47743;
+
+    box-shadow:
+        0 6px 14px rgba(0, 0, 0, 0.30);
+
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+
+    header {
+
+        padding: 20px 15px;
+
+    }
+
+    header h1 {
+
+        font-size: 26px;
+
+    }
+
+    header p {
+
+        font-size: 15px;
+
+    }
+
+    .container {
+
+        padding: 20px 15px;
+
+    }
+
+    .card {
+
+        padding: 30px 20px;
+
+    }
+
+    .card h2 {
+
+        font-size: 24px;
+
+    }
+
+    .info,
+    .valor-final {
+
+        flex-direction: column;
+
+        gap: 8px;
+
+        text-align: center;
+
+    }
+
+    .footer-picapau img {
+
+        width: 80px;
+
+    }
+
+
+    /* =========================
+       REDES SOCIAIS NO CELULAR
+    ========================= */
+
+    .redes-sociais {
+
+        right: 10px;
+
+        bottom: 10px;
+
+        gap: 7px;
+
+    }
+
+    .redes-sociais a {
+
+        width: 36px;
+
+        height: 36px;
+
+    }
+
+    .redes-sociais svg {
+
+        width: 17px;
+
+        height: 17px;
+
+    }
+
+}
