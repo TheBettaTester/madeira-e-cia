@@ -81,6 +81,7 @@ Dessa forma, os dois últimos números digitados representam os centavos.
 20   → R$ 0,20
 200  → R$ 2,00
 2000 → R$ 20,00
+´´´
 
 Eu também quis colocar o Pica-Pau, símbolo da madeira e muito popular no Brasil, linkei um vídeo do YT na imagem do footer.
 
